@@ -19,6 +19,7 @@
 
     # Host-specific
     "${self}/modules/mixins/nvidia-laptop.nix"
+    "${self}/modules/mixins/secureboot.nix"
   ];
 
   environment.systemPackages = with pkgs; [
